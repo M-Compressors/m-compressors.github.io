@@ -55,6 +55,7 @@
   summary: >-
     Drop-in replacement for google/ngx_brotli that can compress on NGINX thread
     pools, so large responses no longer block the worker's event loop.
+  site: https://m-compressors.github.io/ngx_mbrotli/
   repo: https://github.com/M-Compressors/ngx_mbrotli
 
 - name: ngx_mzstd
@@ -64,6 +65,7 @@
   summary: >-
     Drop-in replacement for tokers/zstd-nginx-module with encoder reuse and
     thread-pool compression.
+  site: https://m-compressors.github.io/ngx_mzstd/
   repo: https://github.com/M-Compressors/ngx_mzstd
 
 - name: borrowed-buf
