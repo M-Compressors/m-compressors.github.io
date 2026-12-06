@@ -18,7 +18,7 @@ single output byte where that is possible.
 ## What "byte-identical" means here
 
 For the same input and settings, mbrotli writes the bytes Google Brotli 1.2.0
-writes at qualities 0–11, and mzstd writes the bytes zstd 1.5.7 writes at every
+writes at qualities 0–11, and mzstd writes the bytes zstd 1.6.0 writes at every
 level. Caches, content hashes and pre-compressed files built with the C encoders
 stay valid after switching. Each repository documents the exact settings under which
 this holds and the cases where it does not, such as parallel compression.

@@ -1,7 +1,7 @@
 - name: mbook
   license: MIT OR Apache-2.0
   kind: Rust library and app
-  version: 0.3.7
+  version: 0.3.9
   summary: >-
     Modern e-book format with Markdown, AVIF and OpenZL compression: 4× smaller
     than EPUB, opens in 0.1 ms, decodes only what's on screen. Library, converter
@@ -14,7 +14,7 @@
 - name: mbrotli
   license: MIT OR Apache-2.0
   kind: Rust crate
-  version: 0.5.17
+  version: 0.5.23
   summary: >-
     Google Brotli in safe Rust: encoder ported from the C reference with the same
     output at qualities 0–11, a native decoder, Read/Write adapters and parallel
@@ -27,7 +27,7 @@
 - name: mzstd
   license: MIT OR Apache-2.0
   kind: Rust crate
-  version: 0.2.16
+  version: 0.2.17
   summary: >-
     Zstandard (RFC 8878) in safe Rust: single-threaded output byte-identical to
     zstd 1.6.0, a decoder written from the specification, no_std and a C ABI.
@@ -39,10 +39,11 @@
 - name: mopenzl
   license: MIT OR Apache-2.0
   kind: Rust crate
-  version: 0.2.6
+  version: 0.2.10
   summary: >-
     OpenZL compression and decompression in safe Rust, with byte-identical
-    encoding and parallel compression.
+    encoding and parallel compression, plus a columnar compressed serde format
+    for any Rust type.
   site: https://m-compressors.github.io/mopenzl/
   repo: https://github.com/M-Compressors/mopenzl
   crate: https://crates.io/crates/mopenzl
@@ -51,7 +52,7 @@
 - name: ngx_mbrotli
   license: MIT
   kind: NGINX module
-  version: 0.4.5
+  version: 0.5.0
   summary: >-
     Drop-in replacement for google/ngx_brotli that can compress on NGINX thread
     pools, so large responses no longer block the worker's event loop.
@@ -61,7 +62,7 @@
 - name: ngx_mzstd
   license: MIT
   kind: NGINX module
-  version: 0.2.7
+  version: 0.3.0
   summary: >-
     Drop-in replacement for tokers/zstd-nginx-module with encoder reuse and
     thread-pool compression.
