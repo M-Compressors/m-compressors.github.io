@@ -5,7 +5,7 @@ description: >-
   with serde derives. It splits structs, enums, maps and serde_json::Value into
   typed columns that OpenZL compresses 1.7–2.9× smaller than the same rows written
   one after another, with no schema files and no code generation.
-date: 2026-12-06 20:00:00 +0300
+date: 2026-12-06 18:00:00 +0300
 image: /assets/img/og/mopenzl-serde-columnar-format.png
 projects: [mopenzl]
 tags: [openzl, serde, rust, compression, serialization, columnar]
